@@ -164,6 +164,9 @@ blockquote p {
 	margin: 0;
 	text-transform: uppercase;
 }
+.slider-big.slider-sub-heading{
+    font-size: 46px;
+}
 .slider-small {
     color: #fff;
     display: inline-block;
@@ -280,6 +283,9 @@ blockquote p {
 	background: #fff;
 	opacity:1   
 }
+
+
+
 /*----------------------------HEADER SECTION -----------------------------------*/
 
 .header {
@@ -1574,7 +1580,7 @@ min-height: 140px;
 	.open-text{font-size:17px;}
 	.slider-big{font-size: 45px;}
 	.slider-small,.para-text{font-size:17px;}
-	.slider-link{display:none;}
+	
 	.bg{padding: 100px 0px;text-align:center;}
 	.slider-link {margin-top:10px;}
 	.slider-link i,.slider-link {font-size:12px;}
