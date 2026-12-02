@@ -1672,3 +1672,29 @@ min-height: 140px;
     margin: 28px 0;
   }
 }
+/* Fix: popup close (X) button click */
+.modal .close {
+  position: relative;
+  z-index: 9999;
+  cursor: pointer;
+  pointer-events: auto;
+}
+.modal-header {
+  position: relative;
+  z-index: 9998;
+}/* Contact Us button position */
+ html{
+    scroll-behavior: smooth !important;
+    scroll-padding-top: 100px;
+  }
+ 
+.contact-link-btn {
+  margin-top: 45px;
+  margin-left: 200px;
+}
+@media (max-width: 1200px) {
+  .contact-link-btn {
+    margin-left: 0;
+  }
+ 
+}
