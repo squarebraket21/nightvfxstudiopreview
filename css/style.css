@@ -1353,7 +1353,7 @@ font-size: 16px;
   z-index: 10;
 }
 .image-comparison__range--active ~ .image-comparison__slider {
-  background-color: rgba(255, 255, 255, 0);
+  background-color: rgba(255, 255, 255, 1);
 }
 
 .image-comparison__thumb {
